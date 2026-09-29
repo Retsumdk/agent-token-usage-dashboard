@@ -86,7 +86,9 @@ async function main() {
       }
     });
 
+  if (import.meta.main) {
   program.parse(process.argv);
+}
 }
 
 main().catch(err => {
